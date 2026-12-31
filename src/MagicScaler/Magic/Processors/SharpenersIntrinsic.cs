@@ -36,7 +36,7 @@ internal sealed partial class Convolver4ChanIntrinsic : IConvolver
 				if (gamma)
 				{
 					v0 = Sse.Max(v0, vmin);
-					v0 = Sse.Multiply(v0, Sse.ReciprocalSqrt(v0));
+					v0 = Sse.Sqrt(v0);
 					v0 = Sse.Add(v0, vd);
 					v0 = Sse.Max(v0, vmin);
 					v0 = Sse.Multiply(v0, v0);
@@ -93,7 +93,7 @@ internal sealed partial class Convolver1ChanIntrinsic : IConvolver
 				if (gamma)
 				{
 					v0 = Avx.Max(v0, vmin);
-					v0 = Avx.Multiply(v0, Avx.ReciprocalSqrt(v0));
+					v0 = Avx.Sqrt(v0);
 					v0 = Avx.Add(v0, vd);
 					v0 = Avx.Max(v0, vmin);
 					v0 = Avx.Multiply(v0, v0);
@@ -134,7 +134,7 @@ internal sealed partial class Convolver1ChanIntrinsic : IConvolver
 				if (gamma)
 				{
 					v0 = Sse.Max(v0, vmin);
-					v0 = Sse.Multiply(v0, Sse.ReciprocalSqrt(v0));
+					v0 = Sse.Sqrt(v0);
 					v0 = Sse.Add(v0, vd);
 					v0 = Sse.Max(v0, vmin);
 					v0 = Sse.Multiply(v0, v0);
